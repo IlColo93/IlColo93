@@ -23,7 +23,8 @@ Dai testimonial (testo piccolo, lettura parziale): edizione di agosto con circa 
 
 1. **Fuso orario.** [Non verificato] La pagina scrive CEST, ma a dicembre in Italia vale CET. L'orario reale potrebbe essere 13:30 o 12:30 italiane. Controlla l'email di conferma.
 2. **FAQ non lette.** Apri e leggi: solo o team, che problemi aspettarsi, cosa viene valutato, codice di condotta, come si consegna, se ci sono crediti API per chi gareggia da remoto. I crediti Codex citati valgono per chi è nella sede di Bangalore.
-3. **Costo API.** [Non verificato] Non so se la competizione fornisce chiavi o crediti. Se non li fornisce, prevedi un budget piccolo e usa lo stesso provider che userai in gara.
+3. **Costo API.** [Non verificato] Non so se la competizione fornisce chiavi o crediti. Se non li fornisce, prevedi un budget piccolo.
+4. **Abbonamento Pro e API.** [Non verificato] Per quanto so, l'abbonamento Pro (claude.ai e Claude Code) e le chiamate API da codice sono fatturati separatamente: l'API richiede una chiave e crediti dalla Anthropic Console. Verifica sui piani ufficiali prima del giorno 2.
 
 ## Strategia
 
@@ -41,10 +42,12 @@ Ritmo ipotizzato: 2-3 ore al giorno. [Non verificato] Non so quanto tempo hai. D
    - Installa Python 3, crea un virtualenv, usa pip.
    - Rivedi: variabili, liste, dizionari, funzioni, cicli, file, JSON, classi base.
    - Esercizio: leggi un file JSON, filtra i dati, scrivi un risultato. Da C++ cambia la sintassi, non la logica.
-   - Crea account e chiave API del provider scelto. Salva la chiave in una variabile d'ambiente.
+   - Provider scelto: Claude. Installa Claude Code (incluso nell'abbonamento Pro, con limiti d'uso da verificare) e prova a usarlo su un piccolo script Python.
+   - Crea un account Anthropic Console e una chiave API, con un credito minimo. Salva la chiave in una variabile d'ambiente, mai nel codice.
 
 2. **Giorno 2, dom 6: prima chiamata a un LLM.**
-   - Invia un prompt, leggi la risposta, usa un system prompt.
+   - Installa l'SDK Python `anthropic`. Invia un prompt, leggi la risposta, usa un system prompt.
+   - Per gli esercizi usa il modello più economico (Haiku), per le prove cronometrate quello che userai in gara.
    - Chiedi output in JSON e valida lo schema.
    - Esercizio: classificatore di messaggi (urgente, informativo, spam) con JSON in uscita.
 
@@ -96,4 +99,4 @@ Regola semplice: una soluzione piccola che funziona vale più di una grande a me
 
 - Risposte delle FAQ (soprattutto: cosa viene valutato e come si consegna).
 - Quante ore al giorno puoi dedicare.
-- Quale provider LLM preferisci (se non sai, ne propongo uno).
+- Provider scelto: Claude.
